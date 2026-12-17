@@ -3,7 +3,7 @@ module github.com/linode/packer-plugin-linode
 go 1.26.11
 
 require (
-	github.com/hashicorp/hcl/v2 v2.25.0
+	github.com/hashicorp/hcl/v2 v2.26.0
 	github.com/hashicorp/packer-plugin-sdk v0.6.14
 	github.com/linode/linodego/v2 v2.11.0
 	github.com/mitchellh/mapstructure v1.5.0
